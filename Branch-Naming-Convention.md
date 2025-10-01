@@ -1,0 +1,4 @@
+- **New feature** → `feature/feature-[name]`  
+- **Bugfix** → `bugfix/issue-[number]`  
+- **Review functionality** → `review/review-[functionality]-[name]`  
+- **Refactor** → `refactor/refactor-[whatLabel]-[name]`  

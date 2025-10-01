@@ -1,2 +1,0 @@
-This page defines our **team standards for code reviews**.  
-The goal is to ensure **quality, consistency, maintainability, and security** across our projects, while keeping reviews constructive and collaborative.  

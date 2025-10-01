@@ -1,4 +1,4 @@
 Welcome to the SkillSwap wiki!
 ## Pages
 - [[Current Role]]
-- [[Another Page]]
+- [[[Personale Organisation](https://github.com/SkillSwap-Swent/SkillSwap/wiki/Personale-Organisation)]]

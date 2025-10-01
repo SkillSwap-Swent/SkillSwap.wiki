@@ -1,2 +1,2 @@
-# Scrum Master : ???
-# Project Owner : ???
+# Scrum Master : Layth
+# Project Owner : Eliott

@@ -1,3 +1,3 @@
 Role are change Friday after coach meeting
-# Scrum Master : Layth
-# Product Owner : Younes
+# Scrum Master : Alex
+# Product Owner : Léo

@@ -1,2 +1,4 @@
 https://drive.google.com/file/d/1rOfZrhgLIHESVl5hXkKUbqcG-a3kqDye/view?usp=sharing
-<img width="5318" height="1637" alt="chat_architecture" src="https://github.com/user-attachments/assets/2da066e4-a92f-481f-b8c8-c408c80088af" />
+
+<img width="795" height="460" alt="image" src="https://github.com/user-attachments/assets/bcedced6-fbd2-4582-a583-880ac822d597" />
+

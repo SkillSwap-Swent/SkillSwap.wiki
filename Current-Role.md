@@ -1,5 +1,5 @@
 Role are change Friday after coach meeting
-# Scrum Master : Marcos
-# Product Owner : Joey
-# Next Scrum Master : Leo
+# Scrum Master : Leo
+# Product Owner : Eliott
+# Next Scrum Master : 
 # Next Product Owner : Eliott
